@@ -1,0 +1,9 @@
+Modelos no lineales, se tienen que "liealizar para poder ser usados en la regresion lineal"
+
+modelo exponencial: y = Ae^Bx  .Pares ordenados: (Xi;LnYi)
+modelo potencial: Y= Ax^x   .Pares ordenados: (logXi;LogYi)
+modelo de crecimiento: Y = A(X/b+x). Pares ordenados: (1/Xi;1/Yi)
+
+Modelos exponencial y potencial son curvas que van para arriba al infinito.
+modelo de crecimiento es una curva que no va hacia el infinto de y sino mas al de x.
+si no nos dicen que modelo usar, usamos geogebra para ver los puntos y que grafico de los tres se le aproxima mas.
