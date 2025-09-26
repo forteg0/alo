@@ -69,9 +69,6 @@ print("La solución del sistema es:")
 for i, valor in enumerate(solucion):
     print(f"x{i+1} = {valor} ")
 
+#aloaloaloalao
 
-#alo
-#camvio
-#alo
-#ao
-#aloal
+
