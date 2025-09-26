@@ -17,6 +17,7 @@ def eliminacion_gaussiana(matriz, vector_b):
         pivote = matriz_aumentada[i][i]
         print(f"Pivote: {pivote}")
 
+
         # Verificar si el pivote es cero
         if abs(pivote) < 1e-10:
             raise ValueError("El pivote es cero. La matriz puede ser singular.")
@@ -67,3 +68,10 @@ print('\n-------------------------\n')
 print("La solución del sistema es:")
 for i, valor in enumerate(solucion):
     print(f"x{i+1} = {valor} ")
+
+
+#alo
+#camvio
+#alo
+#ao
+#aloal
